@@ -1,1 +1,1 @@
-{"run":"50985434872","url":"","port":"","health":"","restarts":0,"up":20725,"ts":1797939698,"status":"running","err":"Traceback (most recent call last):","next":"cengmansoor-ship-it/assets-605aa4c5","next_ts":1797939698}
+{"run":"50985434872","url":"","port":"","health":"","restarts":0,"up":21011,"ts":1797939984,"status":"stopped","err":"Traceback (most recent call last):","next":"cengmansoor-ship-it/assets-605aa4c5","next_ts":1797939698}
